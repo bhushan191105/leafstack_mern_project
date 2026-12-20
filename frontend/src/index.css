@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+    html,
+    body {
+        @apply bg-canvas text-slate-100 font-sans antialiased;
+        min-height: 100vh;
+    }
+
+    ::selection {
+        @apply bg-amber-400/30 text-amber-100;
+    }
+}
+
+.leafstack-bg {
+    background-color: #0b1020;
+    background-image:
+        radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 88% 85%, rgba(245, 158, 11, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 75% 18%, rgba(244, 63, 94, 0.08) 0%, transparent 32%);
+    background-attachment: fixed;
+}
+
+.leafstack-input {
+    @apply w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3 text-slate-100 placeholder-slate-500 outline-none transition duration-200 focus:border-amber-400/70 focus:ring-2 focus:ring-amber-400/20;
+}
+
+.leafstack-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-500/20 transition duration-200 hover:from-amber-300 hover:to-orange-400 hover:shadow-amber-500/30 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.leafstack-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/60 px-4 py-2 text-sm font-medium text-slate-200 transition duration-200 hover:border-indigo-400/50 hover:bg-slate-800/80 hover:text-white active:scale-[0.98];
+}
+
+@layer base {
+
+    html,
+    body {
+        @apply bg-canvas text-slate-100 font-sans antialiased;
+        min-height: 100vh;
+    }
+
+    ::selection {
+        @apply bg-amber-400/30 text-amber-100;
+    }
+}
+
+.leafstack-bg {
+    background-color: #0b1020;
+    background-image:
+        radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.22) 0%, transparent 40%),
+        radial-gradient(circle at 88% 85%, rgba(245, 158, 11, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 75% 18%, rgba(244, 63, 94, 0.08) 0%, transparent 32%);
+    background-attachment: fixed;
+}
+
+.leafstack-input {
+    @apply w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3 text-slate-100 placeholder-slate-500 outline-none transition duration-200 focus:border-amber-400/70 focus:ring-2 focus:ring-amber-400/20;
+}
+
+.leafstack-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-500/20 transition duration-200 hover:from-amber-300 hover:to-orange-400 hover:shadow-amber-500/30 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.leafstack-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/60 px-4 py-2 text-sm font-medium text-slate-200 transition duration-200 hover:border-indigo-400/50 hover:bg-slate-800/80 hover:text-white active:scale-[0.98];
+}
